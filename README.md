@@ -14,7 +14,7 @@ The goal of **OakNote** is to build an interactive, human-in-the-loop identifica
 - `tree_vits_v3_int8.onnx` — Quantized Vision Transformer (ViT) model (392×392 input) created and trained by **Team 1** for 146-species visual classification.
 - `tree_vits_v3_336_int8.onnx` — Lightweight quantized Vision Transformer (ViT) model variant (336×336 input) created and trained by **Team 1**.
 - `treelist.py` — Synchronized 146-species class mapping list (Estonian common names and Latin scientific names) matching the exact output indices of **Team 1's** ONNX models.
-- `Tree_Images/` — Sample test images (`Betula_nana.jpg`, `Cotoneaster_horizontalis.jpg`, `Euonymus_nanus.jpg`, `Ginkgo_biloba.jpg`, `Kerria_japonica.jpg`, `Larix_decidua.jpg`, `Ligustrum_vulgare.jpg`, `Malus_domestica.jpg`, `Thuja_plicata.jpg`, and `test_puu.jpg`) used for single-image, batch-folder, and edge-case testing.
+- `Tree_Images/` — Sample test images (`Betula_nana.jpg`, `Cotoneaster_horizontalis.jpg`, `Euonymus_nanus.jpg`, `Kerria_japonica.jpg`, and `test_puu.jpg`) along with `ATTRIBUTIONS.md` documenting CC BY-SA 4.0 image credits.
 - `IDS2026_HW07.ipynb` — Homework 7 notebook covering initial project setup, stakeholder and business understanding, and preliminary data understanding.
 - `IDS2026_HW10.ipynb` — Homework 10 CRISP-DM analysis notebook covering data preparation, baseline comparison, hybrid trait-filtering logic, and evaluation.
 - `OakNote_codes.ipynb` — Full hybrid identification pipeline integrating **Team 1's** ONNX vision models with **Team 2's** dynamic trait elimination, confidence progression experiments.
