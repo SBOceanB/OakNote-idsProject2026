@@ -18,6 +18,9 @@ The goal of **OakNote** is to build an interactive, human-in-the-loop identifica
 - `IDS2026_HW07.ipynb` — Homework 7 notebook covering initial project setup, stakeholder and business understanding, and preliminary data understanding.
 - `IDS2026_HW10.ipynb` — Homework 10 CRISP-DM analysis notebook covering data preparation, baseline comparison, hybrid trait-filtering logic, and evaluation.
 - `OakNote_codes.ipynb` — Full hybrid identification pipeline integrating **Team 1's** ONNX vision models with **Team 2's** dynamic trait elimination, confidence progression experiments.
+- `oaknote_accuracy.png` — Evaluation chart showing identification confidence progression across guided follow-up questions.
+- `oaknote_pca_similarity.png` — 2D Principal Component Analysis (PCA) map visualizing morphological similarity across all 150 species.
+- `oaknote_trait_power.png` — Horizontal bar chart ranking the 12 botanical traits by their splitting power (`nunique`).
 - `README.md` — Project overview, file descriptions, and instructions for reproducing the work.
 
 ## How to Reproduce / Repeat Our Analysis
